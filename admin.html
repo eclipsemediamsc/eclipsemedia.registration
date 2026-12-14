@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090909"><title>Eclipse Media | Admin</title><link rel="stylesheet" href="./styles.css"></head>
+<body><main class="shell admin-shell">
+<header class="topbar"><a class="wordmark" href="./">ECLIPSE<span>MEDIA</span></a><a class="top-link" href="./">← BACK TO FORM</a></header>
+<section class="login-card" id="login-view"><div class="eyebrow"><i></i> PRIVATE ACCESS</div><h1>Admin<br><em>dashboard.</em></h1><p class="intro">Sign in to view Eclipse Media artist registrations.</p>
+<form id="login-form"><label>Email address<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><p class="error" id="login-error" role="alert" hidden></p><button class="button" type="submit" id="login-button">Sign in <span>↗</span></button></form></section>
+<section class="dashboard" id="dashboard" hidden>
+<div class="dash-head"><div><div class="eyebrow"><i></i> PRIVATE DASHBOARD</div><h1>Artist <em>roster.</em></h1><p class="intro">All artist submissions in one place.</p></div><button class="button secondary signout" id="signout">Sign out</button></div>
+<div class="stats"><div><strong id="total">0</strong><span>TOTAL SUBMISSIONS</span></div><div><strong id="spotify-count">0</strong><span>SPOTIFY PROFILES</span></div><div><strong id="apple-count">0</strong><span>APPLE MUSIC PROFILES</span></div></div>
+<div class="roster-head"><h2>Registrations</h2><button class="refresh" id="refresh">↻ Refresh</button></div>
+<input class="search" id="search" placeholder="Search artist, legal name or email...">
+<p class="error" id="dash-error" role="alert" hidden></p><p class="empty" id="empty">Loading submissions...</p><div class="artist-list" id="artist-list"></div>
+</section>
+<footer><span>© <span id="year"></span> ECLIPSE MEDIA</span><span>PRIVATE ADMIN AREA</span></footer>
+</main><script type="module" src="./admin.js"></script></body></html>

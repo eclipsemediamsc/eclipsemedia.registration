@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Eclipse Media | Artist Portal</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="wordmark" href="./">ECLIPSE<span>MEDIA</span></a><a class="top-link" href="./admin.html">ADMIN LOGIN ↗</a></header>
+    <section class="hero"><div class="eyebrow"><i></i> ARTIST REGISTRATION</div><h1>Your music.<br><em>Your identity.</em></h1><p class="intro">Welcome to Eclipse Media. Submit your artist information below to get started.</p></section>
+    <section class="panel">
+      <div id="success" class="success" hidden><div class="check">✓</div><h2>Submission received.</h2><p>Thank you for registering with Eclipse Media. Your details have been sent successfully.</p><button class="button secondary" id="another">Submit another artist</button></div>
+      <form id="artist-form">
+        <div class="section"><span>01</span><h2>Personal details</h2></div>
+        <label>Legal full name <b>*</b><input name="legal_full_name" autocomplete="name" placeholder="Enter your full legal name" required maxlength="200"></label>
+        <label>Artist name <b>*</b><input name="artist_name" placeholder="Your artist or stage name" required maxlength="120"></label>
+        <label>Email address <b>*</b><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="320"></label>
+        <div class="section music"><span>02</span><h2>Artist profiles</h2></div>
+        <p class="helper">Add your artist profile links if you have them. If you don't have an artist account on Spotify or Apple Music, leave that field blank.</p>
+        <label>Spotify artist link <small>OPTIONAL</small><input name="spotify_link" type="url" placeholder="https://open.spotify.com/artist/..."></label>
+        <label>Apple Music artist link <small>OPTIONAL</small><input name="apple_music_link" type="url" placeholder="https://music.apple.com/artist/..."></label>
+        <p class="error" id="error" role="alert" hidden></p>
+        <button class="button" type="submit" id="submit">Submit artist details <span>↗</span></button>
+        <p class="privacy">Your information will be shared with Eclipse Media for artist registration purposes.</p>
+      </form>
+    </section>
+    <footer><span>© <span id="year"></span> ECLIPSE MEDIA</span><span>ARTIST REGISTRATION</span></footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body></html>
